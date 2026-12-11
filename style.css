@@ -1,0 +1,95 @@
+body
+{
+ background-color:#B7E1CD;
+}
+
+h1, h2, h3
+{
+ font-family: Tahoma, Arial;
+}
+
+p
+{
+ font-size: 25px
+}
+
+section
+{
+ background-color:#AAFFDD;
+ font-family: Tahoma, Arial;
+ padding: 16px
+}
+
+footer
+{
+ background-color:#000055;
+ font-family:Tahoma, Arial;
+ padding: 16px;
+ color:#AAFFDD;
+ text-align:center;
+}
+
+img, video
+{
+    display: block;
+    margin: auto;
+    max-width: 100%;
+}
+
+nav
+{
+    background-color: #000055;
+    font-family: tahoma, arial;
+    height: 35px;
+    font-weight: bold;
+}
+
+ul
+{
+    height: auto;
+    padding: 8px 0px;
+    margin: auto;
+}
+
+li 
+{
+  display: inline;  
+  padding: 5px;
+  margin: 0px;
+}
+
+a
+{
+    text-decoration: none;
+    color: #ffffff;
+    padding: 8px 8px 8px 8px;
+}
+
+a:hover
+{
+    color: #000055;
+    background-color: #ffffff;
+}
+
+@media all and (min-width:  960px)
+{
+    body
+    {
+        width: 960px;
+        margin: auto;
+    }
+}
+
+@media all and (max-width:  640px)
+{
+    nav 
+    {
+        height: 100%;
+    }
+    li
+    {
+        display: block;
+        padding: 10px;
+        margin: 0px;
+    }
+}
